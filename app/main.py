@@ -119,7 +119,7 @@ def create_app(store: GameStore | None = None, results_dir: Path = RESULTS_DIR) 
 
     @app.get("/api/health")
     def health() -> dict[str, str]:
-        """Used by tests and to check the deployed Space is awake."""
+        """Used by tests and to as the health check of the deployed app (render.yaml)."""
         return {"status": "ok"}
 
     @app.get("/api/opponents")
