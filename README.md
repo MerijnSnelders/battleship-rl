@@ -39,7 +39,7 @@ One Python game engine (`src/battleship`) is the single source of truth. The Fas
 | Backend | FastAPI |
 | Frontend | Plain HTML, CSS, JavaScript |
 | Training | Gymnasium, Stable-Baselines3, sb3-contrib |
-| Hosting | Hugging Face Spaces (Docker) |
+| Hosting | Render (Docker, free plan) |
 | Model | Hugging Face Hub |
 | Quality | pytest, ruff, GitHub Actions |
 
