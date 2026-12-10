@@ -2,7 +2,9 @@
 
 Play Battleship against five AI opponents, from a random shooter to a reinforcement learning agent I trained myself, and see exactly how good each one is.
 
-> **Status:** in development. Live demo and results arrive with the milestones below.
+**Play it:** [battleship-rl.onrender.com](https://battleship-rl.onrender.com) (benchmark charts at [/stats](https://battleship-rl.onrender.com/stats))
+
+> **Status:** v0.3.0, playable online against the four heuristic AIs. The RL agent arrives in v0.4. The server runs on Render's free plan, so the first visit after a quiet spell takes about a minute while it wakes up.
 
 ## The question
 
@@ -62,9 +64,9 @@ Training dependencies are optional: `uv sync --extra rl`.
 
 ## Roadmap
 
-- [ ] **v0.1** Game engine with tests
-- [ ] **v0.2** Heuristic AIs and benchmark
-- [ ] **v0.3** Playable online
+- [x] **v0.1** Game engine with tests
+- [x] **v0.2** Heuristic AIs and benchmark
+- [x] **v0.3** Playable online
 - [ ] **v0.4** Trained agent in the game
 - [ ] **v1.0** Results, write-up and advice
 
@@ -75,6 +77,7 @@ Training dependencies are optional: `uv sync --extra rl`.
 - [Research notes](docs/research.md)
 - [Experiment log](docs/experiments.md)
 - [Advice](docs/advice.md): the answer to the research question
+- [Changelog](CHANGELOG.md): what each release contains
 
 ## License
 

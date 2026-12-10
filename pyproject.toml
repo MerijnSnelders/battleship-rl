@@ -1,6 +1,6 @@
 [project]
 name = "battleship-rl"
-version = "0.0.1"
+version = "0.3.0"
 description = "Hosted Battleship game against heuristic AIs and a self-trained reinforcement learning agent"
 readme = "README.md"
 license = "MIT"
