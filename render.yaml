@@ -1,9 +1,9 @@
 # Render Blueprint: the hosted game. Spec: https://render.com/docs/blueprint-spec
 #
 # Render builds the Dockerfile and deploys every commit on main, but only after the GitHub
-# checks on that commit pass (ci.yml runs on pushes to main for this reason). The free plan
-# sleeps after 15 minutes without visitors and takes about a minute to wake up; games are
-# kept in memory, so a restart or sleep ends the games in progress.
+# checks on that commit pass (.github/workflows/.ci.yml runs on pushes to main for this
+# reason). The free plan sleeps after 15 minutes without visitors and takes about a minute
+# to wake up; games are kept in memory, so a restart or sleep ends the games in progress.
 
 services:
   - type: web

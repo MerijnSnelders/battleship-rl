@@ -42,5 +42,5 @@ def test_image_contains_what_the_server_reads():
 
 
 def test_ci_runs_on_main_so_render_can_deploy():
-    ci = (ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
+    ci = (ROOT / ".github" / "workflows" / ".ci.yml").read_text(encoding="utf-8")
     assert "branches: [develop, main]" in ci
